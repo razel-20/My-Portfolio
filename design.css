@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+.navbar{
+    position: fixed;
+    width: 100%;
+    padding: 35px 12%;
+    background: #1a1a1a !important;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo{
+    color: #ddd;
+    font-size: 25px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-left: 50px;
+    margin-right: 200px;
+}
+
+.logo:hover{
+    color:maroon;
+    text-shadow: 0 0 25px red,
+                 0 0 50px red;
+    transform: scale(1.1);
+
+}
+
+span{
+    color: maroon;
+}
+
+.navbar-nav a{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    margin-left: 50px;
+}
+
+.navbar-nav a:hover{
+    color: maroon;
+}
+
+.navbar-nav a:active{
+    color: maroon;
+    text-shadow: 0 0 25px red,
+                 0 0 50px red;
+}
+
+
+.image{
+    width: 180px;
+    height: 180px;;
+    border-radius: 50%;
+}
+
+
+.custom-card {
+    background: #1f1f1f;
+    color: white;
+    border-radius: 15px;
+    border: 1px solid white;
+    padding: 10px;
+    transition: 0.3s ease;
+}
+
+
+.custom-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px red;
+}
+
+.cert-image{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border-radius: 10px;
+    display: block;      
+    border-radius: 10px;
+
+}
+
+@media (max-width: 768px){
+    .custom-card {
+        padding: 15px;
+    }
+}
+
+.card{
+        background: #1a1a1a !important;
+
+}
+
+.project-image{
+    width: 100%;
+    max-width: 400px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.stack {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 50px;
+    list-style: none;
+    font-size: larger;
+
+
+}
+
+p{
+   font-size: 150%;
+}
+
+
+
+
+
+
+
+
+
+
